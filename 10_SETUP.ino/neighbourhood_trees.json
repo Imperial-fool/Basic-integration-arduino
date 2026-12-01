@@ -1,0 +1,1266 @@
+[
+  {
+    "neighbourhood": "Agincourt North",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Agincourt South-Malvern West",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Maple, Norway Schwedler"
+    ]
+  },
+  {
+    "neighbourhood": "Alderwood",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Annex",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Avondale",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Banbury-Don Mills",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Pine, Austrian"
+    ]
+  },
+  {
+    "neighbourhood": "Bathurst Manor",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Birch, white"
+    ]
+  },
+  {
+    "neighbourhood": "Bay-Cloverhill",
+    "species": [
+      "Honey locust",
+      "Oak, red",
+      "Elm"
+    ]
+  },
+  {
+    "neighbourhood": "Bayview Village",
+    "species": [
+      "Spruce, Colorado blue",
+      "Maple, Norway",
+      "Maple, Norway Schwedler"
+    ]
+  },
+  {
+    "neighbourhood": "Bayview Woods-Steeles",
+    "species": [
+      "Maple, Norway",
+      "Honey locust Shademaster",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Bedford Park-Nortown",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Beechborough-Greenbrook",
+    "species": [
+      "Maple, Norway",
+      "Elm, Siberian",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Bendale South",
+    "species": [
+      "Maple, Norway",
+      "Maple, Norway Schwedler",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Bendale-Glen Andrew",
+    "species": [
+      "Linden, littleleaf",
+      "Maple, Norway",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Birchcliffe-Cliffside",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Black Creek",
+    "species": [
+      "Kentucky coffeetree",
+      "Honey locust",
+      "Maple, Norway"
+    ]
+  },
+  {
+    "neighbourhood": "Blake-Jones",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Linden"
+    ]
+  },
+  {
+    "neighbourhood": "Briar Hill-Belgravia",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Bridle Path-Sunnybrook-York Mills",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Pine, Austrian"
+    ]
+  },
+  {
+    "neighbourhood": "Broadview North",
+    "species": [
+      "Maple, Norway",
+      "Serviceberry",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Brookhaven-Amesbury",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Cabbagetown-South St.James Town",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Caledonia-Fairbank",
+    "species": [
+      "Maple, Norway",
+      "Maple, Manitoba",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Casa Loma",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Centennial Scarborough",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Church-Wellesley",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Elm"
+    ]
+  },
+  {
+    "neighbourhood": "Clairlea-Birchmount",
+    "species": [
+      "Lilac, Japanese",
+      "Maple, Norway",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "Clanton Park",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust Skyline"
+    ]
+  },
+  {
+    "neighbourhood": "Cliffcrest",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Maple, sugar"
+    ]
+  },
+  {
+    "neighbourhood": "Corso Italia-Davenport",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Danforth",
+    "species": [
+      "Maple, silver",
+      "Maple, Norway",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Danforth East York",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Serviceberry"
+    ]
+  },
+  {
+    "neighbourhood": "Don Valley Village",
+    "species": [
+      "Maple, Norway",
+      "Maple, Norway Schwedler",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Dorset Park",
+    "species": [
+      "Maple, Norway",
+      "Lilac, Japanese",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Dovercourt Village",
+    "species": [
+      "Maple, Norway",
+      "Cedar, white",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Downsview",
+    "species": [
+      "Honey locust",
+      "Spruce, Colorado blue",
+      "Maple, Norway"
+    ]
+  },
+  {
+    "neighbourhood": "Downtown Yonge East",
+    "species": [
+      "Honey locust",
+      "Elm",
+      "Maple, Norway"
+    ]
+  },
+  {
+    "neighbourhood": "Dufferin Grove",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "East End-Danforth",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "East L'Amoreaux",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "East Willowdale",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Edenbridge-Humber Valley",
+    "species": [
+      "Spruce, Colorado blue",
+      "Maple, Norway",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Eglinton East",
+    "species": [
+      "Linden, littleleaf",
+      "Maple, Norway",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Elms-Old Rexdale",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Englemount-Lawrence",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Eringate-Centennial-West Deane",
+    "species": [
+      "Maple, Norway",
+      "Linden",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Etobicoke City Centre",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "Etobicoke West Mall",
+    "species": [
+      "Maple, Norway",
+      "Apple, Sargents",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Fenside-Parkwoods",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Flemingdon Park",
+    "species": [
+      "Maple, Norway",
+      "Pine, Austrian",
+      "Ginkgo"
+    ]
+  },
+  {
+    "neighbourhood": "Forest Hill North",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Forest Hill South",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Fort York-Liberty Village",
+    "species": [
+      "Oak, red",
+      "Kentucky coffeetree",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Glenfield-Jane Heights",
+    "species": [
+      "Maple, Norway",
+      "Kentucky coffeetree",
+      "Ginkgo"
+    ]
+  },
+  {
+    "neighbourhood": "Golfdale-Cedarbrae-Woburn",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Greenwood-Coxwell",
+    "species": [
+      "Maple, Norway",
+      "Linden",
+      "Ash, green"
+    ]
+  },
+  {
+    "neighbourhood": "Guildwood",
+    "species": [
+      "Ash, green",
+      "Maple, Norway",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Harbourfront-CityPlace",
+    "species": [
+      "Oak, red",
+      "Honey locust",
+      "Elm"
+    ]
+  },
+  {
+    "neighbourhood": "Henry Farm",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Pine, Austrian"
+    ]
+  },
+  {
+    "neighbourhood": "High Park North",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "High Park-Swansea",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Elm, Siberian"
+    ]
+  },
+  {
+    "neighbourhood": "Highland Creek",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Hillcrest Village",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Apple, Sargents"
+    ]
+  },
+  {
+    "neighbourhood": "Humber Bay Shores",
+    "species": [
+      "Ash, white",
+      "Ash, green",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Humber Heights-Westmount",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Spruce, white"
+    ]
+  },
+  {
+    "neighbourhood": "Humber Summit",
+    "species": [
+      "Kentucky coffeetree",
+      "Honey locust Skyline",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Humbermede",
+    "species": [
+      "Maple, Norway",
+      "Kentucky coffeetree",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Humewood-Cedarvale",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Elm, Siberian"
+    ]
+  },
+  {
+    "neighbourhood": "Ionview",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Skyline"
+    ]
+  },
+  {
+    "neighbourhood": "Islington",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Junction Area",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Junction-Wallace Emerson",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Keelesdale-Eglinton West",
+    "species": [
+      "Maple, Norway",
+      "Maple, Manitoba",
+      "Elm, Siberian"
+    ]
+  },
+  {
+    "neighbourhood": "Kennedy Park",
+    "species": [
+      "Elm, Siberian",
+      "Maple, Norway",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Kensington-Chinatown",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Elm"
+    ]
+  },
+  {
+    "neighbourhood": "Kingsview Village-The Westway",
+    "species": [
+      "Maple, Norway",
+      "Lilac, Japanese",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Kingsway South",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "L'Amoreaux West",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Lambton Baby Point",
+    "species": [
+      "Oak, red",
+      "Maple, Norway",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Lansing-Westgate",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Lawrence Park North",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Maple, Freeman Autumn Blaze"
+    ]
+  },
+  {
+    "neighbourhood": "Lawrence Park South",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Leaside-Bennington",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Maple, Freeman Autumn Blaze"
+    ]
+  },
+  {
+    "neighbourhood": "Little Portugal",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Long Branch",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Malvern East",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Malvern West",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Shademaster"
+    ]
+  },
+  {
+    "neighbourhood": "Maple Leaf",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Markland Wood",
+    "species": [
+      "Maple, Norway",
+      "Apple, Sargents",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Milliken",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Honey locust Skyline"
+    ]
+  },
+  {
+    "neighbourhood": "Mimico-Queensway",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Morningside",
+    "species": [
+      "Maple, Norway",
+      "Honey locust Shademaster",
+      "Maple, Norway Schwedler"
+    ]
+  },
+  {
+    "neighbourhood": "Morningside Heights",
+    "species": [
+      "Honey locust Shademaster",
+      "Hackberry",
+      "Maple, Freeman Armstrong"
+    ]
+  },
+  {
+    "neighbourhood": "Moss Park",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Elm"
+    ]
+  },
+  {
+    "neighbourhood": "Mount Dennis",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Elm, Siberian"
+    ]
+  },
+  {
+    "neighbourhood": "Mount Olive-Silverstone-Jamestown",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Ginkgo"
+    ]
+  },
+  {
+    "neighbourhood": "Mount Pleasant East",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "New Toronto",
+    "species": [
+      "Maple, Norway",
+      "Apple, Sargents",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Newtonbrook East",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Newtonbrook West",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Maple, Norway Schwedler"
+    ]
+  },
+  {
+    "neighbourhood": "North Riverdale",
+    "species": [
+      "Maple, silver",
+      "Maple, Norway",
+      "Linden"
+    ]
+  },
+  {
+    "neighbourhood": "North St.James Town",
+    "species": [
+      "Maple, Norway",
+      "Ginkgo",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "North Toronto",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "O'Connor-Parkview",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Oakdale-Beverley Heights",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "Oakridge",
+    "species": [
+      "Oak, red",
+      "Maple, Manitoba",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Oakwood Village",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Old East York",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Palmerston-Little Italy",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Parkwoods-O'Connor Hills",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Birch, white"
+    ]
+  },
+  {
+    "neighbourhood": "Pelmo Park-Humberlea",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Playter Estates-Danforth",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Pleasant View",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf Greenspire",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Princess-Rosethorn",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Apple, Sargents"
+    ]
+  },
+  {
+    "neighbourhood": "Regent Park",
+    "species": [
+      "Oak, red",
+      "Planetree, London",
+      "Planetree, London Bloodgood"
+    ]
+  },
+  {
+    "neighbourhood": "Rexdale-Kipling",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Rockcliffe-Smythe",
+    "species": [
+      "Maple, Norway",
+      "Elm, Siberian",
+      "Maple, Manitoba"
+    ]
+  },
+  {
+    "neighbourhood": "Roncesvalles",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "Rosedale-Moore Park",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Runnymede-Bloor West Village",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Oak, black"
+    ]
+  },
+  {
+    "neighbourhood": "Rustic",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Scarborough Village",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "South Eglinton-Davisville",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "South Parkdale",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "South Riverdale",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "St Lawrence-East Bayfront-The Islands",
+    "species": [
+      "Honey locust",
+      "Elm",
+      "Ash, green"
+    ]
+  },
+  {
+    "neighbourhood": "St.Andrew-Windfields",
+    "species": [
+      "Spruce, Colorado blue",
+      "Maple, Norway",
+      "Pine, Austrian"
+    ]
+  },
+  {
+    "neighbourhood": "Steeles",
+    "species": [
+      "Maple, Norway",
+      "Honey locust Shademaster",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Stonegate-Queensway",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Tam O'Shanter-Sullivan",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Apple, Sargents"
+    ]
+  },
+  {
+    "neighbourhood": "Taylor-Massey",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Ginkgo"
+    ]
+  },
+  {
+    "neighbourhood": "The Beaches",
+    "species": [
+      "Oak, red",
+      "Maple, Norway",
+      "Ash, green"
+    ]
+  },
+  {
+    "neighbourhood": "Thistletown-Beaumond Heights",
+    "species": [
+      "Maple, Norway",
+      "Linden",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Thorncliffe Park",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Maple, Freeman Autumn Blaze"
+    ]
+  },
+  {
+    "neighbourhood": "Trinity-Bellwoods",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "University",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Victoria Village",
+    "species": [
+      "Spruce, Colorado blue",
+      "Maple, Norway",
+      "Apple, Sargents"
+    ]
+  },
+  {
+    "neighbourhood": "Wellington Place",
+    "species": [
+      "Honey locust",
+      "Elm",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "West Hill",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Apple, Sargents"
+    ]
+  },
+  {
+    "neighbourhood": "West Humber-Clairville",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "West Queen West",
+    "species": [
+      "Honey locust",
+      "Maple, Norway",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "West Rouge",
+    "species": [
+      "Maple, Norway",
+      "Honey locust Shademaster",
+      "Maple, Norway Schwedler"
+    ]
+  },
+  {
+    "neighbourhood": "Westminster-Branson",
+    "species": [
+      "Maple, Norway",
+      "Spruce, Colorado blue",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Weston",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Honey locust"
+    ]
+  },
+  {
+    "neighbourhood": "Weston-Pelham Park",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Wexford/Maryvale",
+    "species": [
+      "Maple, Norway",
+      "Kentucky coffeetree",
+      "Honey locust Skyline"
+    ]
+  },
+  {
+    "neighbourhood": "Willowdale West",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Spruce, Colorado blue"
+    ]
+  },
+  {
+    "neighbourhood": "Willowridge-Martingrove-Richview",
+    "species": [
+      "Maple, Norway",
+      "Linden, littleleaf",
+      "Linden"
+    ]
+  },
+  {
+    "neighbourhood": "Woburn North",
+    "species": [
+      "Linden, littleleaf",
+      "Maple, Norway",
+      "Kentucky coffeetree"
+    ]
+  },
+  {
+    "neighbourhood": "Woodbine Corridor",
+    "species": [
+      "Maple, Norway",
+      "Oak, red",
+      "Linden"
+    ]
+  },
+  {
+    "neighbourhood": "Woodbine-Lumsden",
+    "species": [
+      "Maple, Norway",
+      "Maple, silver",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Wychwood",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Oak, red"
+    ]
+  },
+  {
+    "neighbourhood": "Yonge-Bay Corridor",
+    "species": [
+      "Honey locust",
+      "Elm",
+      "Honey locust Ruby Lace"
+    ]
+  },
+  {
+    "neighbourhood": "Yonge-Doris",
+    "species": [
+      "Honey locust",
+      "Oak, red",
+      "Lilac, Japanese"
+    ]
+  },
+  {
+    "neighbourhood": "Yonge-Eglinton",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Linden, littleleaf"
+    ]
+  },
+  {
+    "neighbourhood": "Yonge-St.Clair",
+    "species": [
+      "Maple, Norway",
+      "Honey locust",
+      "Maple, silver"
+    ]
+  },
+  {
+    "neighbourhood": "York University Heights",
+    "species": [
+      "Maple, Norway",
+      "Kentucky coffeetree",
+      "Honey locust Skyline"
+    ]
+  },
+  {
+    "neighbourhood": "Yorkdale-Glen Park",
+    "species": [
+      "Maple, Norway",
+      "Kentucky coffeetree",
+      "Spruce, Colorado blue"
+    ]
+  }
+]
