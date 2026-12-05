@@ -27,7 +27,10 @@ int32_t lat,lon = 0;
 
 int32_t illuminance = 0;
 
-uint32_t tGPS = 0, tTHS = 0, tLux = 0, tDisp = 0, tStatus = 0;
+bool lastA = false, lastB = false, lastC = false;
+uint32_t tDebounce = 0;
+
+uint32_t tSensors = 0, tDisp = 0, tStatus = 0;
 
 
 void halt(const char *msg) {
@@ -315,28 +318,32 @@ void setup() {
 
 void loop() {
 
-  bool aPressed = !digitalRead(BUTTON_A);
-  bool bPressed = !digitalRead(BUTTON_B);
-  bool cPressed = !digitalRead(BUTTON_C);
+  if (due(tDebounce, 50)) { 
+    bool aPressed = !digitalRead(BUTTON_A);
+    bool bPressed = !digitalRead(BUTTON_B);
+    bool cPressed = !digitalRead(BUTTON_C);
 
-  if(aPressed) increment_plant();
+    if (aPressed && !lastA) increment_plant();
+    if (bPressed && !lastB) SHOWPLANTS = !SHOWPLANTS;
+    if (cPressed && !lastC) decrement_plant();
 
-  if(bPressed) SHOWPLANTS = !SHOWPLANTS;
+    lastA = aPressed;
+    lastB = bPressed;
+    lastC = cPressed;
+  }
 
-  if(cPressed) decrement_plant();
-
-
-  GPS_OK = readGPS();
-  THS_OK = readTHS();
-  LUX_OK = readLux(); 
-
+  if (due(tSensors, 250)) {
+    GPS_OK = readGPS();
+    THS_OK = readTHS();
+    LUX_OK = readLux();
+  }
   if (due(tDisp, 500))  refreshDisplay();
 
   if (due(tStatus, 1000)) {
     Serial.print(F("THS:")); Serial.print(THS_OK ? F("ok") : F("FAIL"));
     Serial.print(F(" LUX:")); Serial.print(LUX_OK ? F("ok") : F("FAIL"));
     Serial.print(F(" GPS:")); Serial.println(GPS_OK ? F("ok") : GPS->fix ? F("fix") : F("nofix"));
-    THS_OK, LUX_OK, GPS_OK = false;
+    THS_OK = LUX_OK = GPS_OK = false;
   }
 
 }
