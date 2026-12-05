@@ -4,6 +4,11 @@
 #include <Adafruit_TSL2591.h>
 #include <Adafruit_Sensor.h>
 #include "toronto_geo.h"
+#include "plant_header.h"
+
+#define BUTTON_A 9
+#define BUTTON_B 6
+#define BUTTON_C 5
 
 Adafruit_GPS *GPS = nullptr;
 Adafruit_HTU31D *Temp_Humidity_sensor = nullptr;
@@ -14,8 +19,10 @@ Adafruit_SH1107 *Display = nullptr;
 Global Vars
 */
 bool THS_OK, LUX_OK, GPS_OK = true;
+bool SHOWPLANTS = false;
 
 float humidity, temp = 0.0f;
+
 int32_t lat,lon = 0;
 
 int32_t illuminance = 0;
@@ -35,13 +42,14 @@ bool due(uint32_t &last, uint32_t period) {
 
 void printLocation(Print &out) { 
   int n = tgeo_find(TGEO_NEIGHBOURHOOD, lat, lon);
-  int p = tgeo_find(TGEO_PARK, lat, lon);
+  plants_for_neighbourhood(n);
+  //int p = tgeo_find(TGEO_PARK, lat, lon);
   if(n > 0){
   out.print("Neighbourhood: "); out.print(tgeo_name(n));
   }
-  if(p > 0){
-  out.print("Park: "); out.print(tgeo_name(p));
-  }
+  //if(p > 0){
+  //out.print("Park: "); out.print(tgeo_name(p));
+  //}
 }
 /*
 GPS init and functions
@@ -185,11 +193,16 @@ bool readLux(){
   uint16_t ir = full >> 16; //we shift over the upper half and assign it to ir
   uint16_t visible = full & 0xFFFF; //we 'and' the full with 0xFFFF which zeros out the top assigning the lower channel to visible 
    if (visible == 0xFFFF || ir == 0xFFFF) {
+    illuminance = -1;
     return false;
   }
   float lux = Lux_sensor->calculateLux(visible, ir);
   if (lux < 0) {
     illuminance = 0;
+    return true;
+  }
+  if (lux > 88000){
+    illuminance = 88000;
     return true;
   }
   illuminance = (int32_t)lroundf(lux); //calculate and return an int that is between 0 and 88000 representing the rough range of the sensor
@@ -208,6 +221,28 @@ void printLux(Print &out) {
 /*
 end Lux_sensor init and functions
 */
+
+/*print plant 
+struct PlantData {
+  const char *name;
+  float avg_temp;
+  float max_temp;
+  float min_temp;
+  float avg_humidity;
+  float max_humidity;
+  float min_humidity;
+  const char *ideal_light;
+};
+*/
+void printPlant(Print &out){
+  const PlantData* tree = get_current_plantdata();
+  out.println(F("name: ")); out.print(tree->name);
+  out.println(F("temp: ")); out.print(tree->avg_temp);
+  out.println(F("min/max: ")); out.print(tree->min_temp); out.print('/'); out.print(tree->max_temp);
+  out.println(F("avg humid: ")); out.print(tree->avg_humidity);
+  out.println(F("min/max: ")); out.print(tree->min_humidity); out.print('/'); out.print(tree->max_humidity);
+  out.println(F("light pref: ")); out.print(tree->ideal_light);
+}
 
 /* display init and functions*/
 bool initDisplay() {
@@ -228,10 +263,15 @@ bool initDisplay() {
 void refreshDisplay() {
   Display->clearDisplay();
   Display->setCursor(0, 0);
-  printGPS(*Display);
-  printTHS(*Display);
-  printLux(*Display);
-  printLocation(*Display);
+  if (SHOWPLANTS) {
+    printPlant(*Display);
+  }
+  else { 
+    printGPS(*Display);
+    printTHS(*Display);
+    printLux(*Display);
+    printLocation(*Display);
+  }
   yield();
   Display->display();
 }
@@ -240,8 +280,13 @@ void setup() {
   Serial.begin(115200);
   while (!Serial && millis() < 3000) {};
 
+  pinMode(BUTTON_A, INPUT_PULLUP);
+  pinMode(BUTTON_B, INPUT_PULLUP);
+  pinMode(BUTTON_C, INPUT_PULLUP);
+
   if (!initDisplay()) halt("Display init failed");
 
+  
   bool failed = false;
 
   if (initGPS()) {
@@ -269,6 +314,17 @@ void setup() {
 }
 
 void loop() {
+
+  bool aPressed = !digitalRead(BUTTON_A);
+  bool bPressed = !digitalRead(BUTTON_B);
+  bool cPressed = !digitalRead(BUTTON_C);
+
+  if(aPressed) increment_plant();
+
+  if(bPressed) SHOWPLANTS = !SHOWPLANTS;
+
+  if(cPressed) decrement_plant();
+
 
   GPS_OK = readGPS();
   THS_OK = readTHS();
