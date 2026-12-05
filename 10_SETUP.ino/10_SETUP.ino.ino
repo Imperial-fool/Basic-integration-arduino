@@ -236,12 +236,12 @@ struct PlantData {
 */
 void printPlant(Print &out){
   const PlantData* tree = get_current_plantdata();
-  out.println(F("name: ")); out.print(tree->name);
-  out.println(F("temp: ")); out.print(tree->avg_temp);
-  out.println(F("min/max: ")); out.print(tree->min_temp); out.print('/'); out.print(tree->max_temp);
-  out.println(F("avg humid: ")); out.print(tree->avg_humidity);
-  out.println(F("min/max: ")); out.print(tree->min_humidity); out.print('/'); out.print(tree->max_humidity);
-  out.println(F("light pref: ")); out.print(tree->ideal_light);
+  out.print(F("name: ")); out.println(tree->name);
+  out.print(F("a temp: ")); out.println(tree->avg_temp);
+  out.print(F("min/max: ")); out.print(tree->min_temp); out.print('/'); out.println(tree->max_temp);
+  out.print(F("a hum: ")); out.println(tree->avg_humidity);
+  out.print(F("min/max: ")); out.print(tree->min_humidity); out.print('/'); out.println(tree->max_humidity);
+  out.print(F("l pref: ")); out.println(tree->ideal_light);
 }
 
 /* display init and functions*/
