@@ -10,6 +10,19 @@
 int CURRENT_NEIGHBOURHOOD;
 int CURRENT_PLANT;
 
+typedef enum {
+  Low,
+  Comfortable,
+  Ideal,
+  High,
+  err
+} Range;
+typedef enum {
+  Night,
+  Indirect,
+  Partial,
+  Direct
+} Light_Level;
 
 struct PlantData {
   const char *name;
