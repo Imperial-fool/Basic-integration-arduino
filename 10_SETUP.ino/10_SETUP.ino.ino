@@ -282,19 +282,23 @@ void printPlant(Print &out){
 void printPlantTemp(Print &out){
   char str[10];
   snprintf(str, sizeof(str), "%.2f", temp);
-  out.print("It is currently "); out.print(str); out.println("\u00B0C,");
+  out.print("It is currently "); out.print(str); out.println(" C,");
 
   const PlantData* tree = get_current_plantdata();
   Range r = getRange(temp, tree->min_temp, tree->max_temp, tree->avg_temp, 5.0f);
   switch (r){
     case Low:
       out.print("it's too cold for the "); out.print(tree->name); out.println(" right now");
+      break;
     case Comfortable:
       out.print("The "); out.print(tree->name); out.println("is within a comfortable temp range");
+      break;
     case Ideal:
       out.print("The "); out.print(tree->name); out.println("is within it's ideal temp range");
+      break;
     case High:
       out.print("it is too warm for the"); out.print(tree->name); out.println(" right now");
+      break;
     default:
       out.println(F("Whoops! Something went wrong"));
   }
@@ -310,12 +314,16 @@ void printPlantHumidity(Print &out){
   switch (r){
     case Low:
       out.print("it is too dry for the"); out.print(tree->name); out.println(" right now");
+      break;
     case Comfortable:
       out.print("The "); out.print(tree->name); out.println("is within a comfortable humidity range");
+      break;
     case Ideal:
       out.print("The "); out.print(tree->name); out.println("is within it's ideal humidity range");
+      break;
     case High:
       out.print("it is too wet for the"); out.print(tree->name); out.println(" right now");
+      break;
     default:
       out.println(F("Whoops! Something went wrong"));
   }
@@ -359,18 +367,22 @@ void printPlantLux(Print &out){
       if(level[2] == 1) out.print("ideal");
       else out.print("not ideal");
       out.print("for the "); out.println(tree->name);
+      break;
     case Partial:
       out.print("You are in partial sun or shade, which is ");
       if(level[1] == 1) out.print("ideal");
       else out.print("not ideal");
       out.print("for the "); out.println(tree->name);
+      break;
     case Indirect:
       out.print("You are in indirect sun, which is ");
       if(level[0] == 1) out.print("ideal");
       else out.print("not ideal");
       out.print("for the "); out.println(tree->name);
+      break;
     case Night:
-     out.print("It's...night, the "); out.print(tree->name); out.println("is sleeping");
+     out.print("It's...night, the "); out.print(tree->name); out.println(" is sleeping");
+     break;
     default:
       out.println(F("Whoops! Something went wrong"));
   }
@@ -401,10 +413,13 @@ void refreshDisplay() {
     switch(whatShow){
       case 2:
         printPlantLux(*Display);
+        break;
       case 1:
         printPlantHumidity(*Display);
+        break;
       case 0:
         printPlantTemp(*Display);
+        break;
       default:
         printPlant(*Display);
     }
