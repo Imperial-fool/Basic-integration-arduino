@@ -280,9 +280,7 @@ void printPlant(Print &out){
 }
 
 void printPlantTemp(Print &out){
-  char str[10];
-  snprintf(str, sizeof(str), "%.2f", temp);
-  out.print("It is currently "); out.print(str); out.println(" C,");
+  out.print("It is currently "); out.print(temp); out.println(" C,");
 
   const PlantData* tree = get_current_plantdata();
   Range r = getRange(temp, tree->min_temp, tree->max_temp, tree->avg_temp, 5.0f);
@@ -305,9 +303,7 @@ void printPlantTemp(Print &out){
 
 }
 void printPlantHumidity(Print &out){
-  char str[10];
-  snprintf(str, sizeof(str), "%.2f", humidity);
-  out.print("It is currently"); out.print(str); out.println("% humidity,");
+  out.print("It is currently"); out.print(humidity); out.println("% humidity,");
 
   const PlantData* tree = get_current_plantdata();
   Range r = getRange(temp, tree->min_humidity, tree->max_humidity, tree->avg_humidity, 10.0f);
