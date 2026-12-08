@@ -210,8 +210,8 @@ Lux_sensor init and functions
 bool initLux() {
   Lux_sensor = new Adafruit_TSL2591();
   if(Lux_sensor->begin(&Wire)){
-    Lux_sensor->setGain(TSL2591_GAIN_MED);
-    Lux_sensor->setTiming(TSL2591_INTEGRATIONTIME_300MS);
+    Lux_sensor->setGain(TSL2591_GAIN_LOW);
+    Lux_sensor->setTiming(TSL2591_INTEGRATIONTIME_100MS);
     return true;
   };
   return false;
@@ -289,13 +289,13 @@ void printPlantTemp(Print &out){
       out.print("it's too cold for the "); out.print(tree->name); out.println(" right now");
       break;
     case Comfortable:
-      out.print("The "); out.print(tree->name); out.println("is within a comfortable temp range");
+      out.print("The "); out.println(tree->name); out.println("is within a comfortable temp range");
       break;
     case Ideal:
-      out.print("The "); out.print(tree->name); out.println("is within it's ideal temp range");
+      out.print("The "); out.println(tree->name); out.println("is within it's ideal temp range");
       break;
     case High:
-      out.print("it is too warm for the"); out.print(tree->name); out.println(" right now");
+      out.print("it is too warm for the"); out.println(tree->name); out.println(" right now");
       break;
     default:
       out.println(F("Whoops! Something went wrong"));
@@ -306,19 +306,19 @@ void printPlantHumidity(Print &out){
   out.print("It is currently"); out.print(humidity); out.println("% humidity,");
 
   const PlantData* tree = get_current_plantdata();
-  Range r = getRange(temp, tree->min_humidity, tree->max_humidity, tree->avg_humidity, 10.0f);
+  Range r = getRange(humidity, tree->min_humidity, tree->max_humidity, tree->avg_humidity, 10.0f);
   switch (r){
     case Low:
-      out.print("it is too dry for the"); out.print(tree->name); out.println(" right now");
+      out.print("it is too dry for the"); out.println(tree->name); out.println(" right now");
       break;
     case Comfortable:
-      out.print("The "); out.print(tree->name); out.println("is within a comfortable humidity range");
+      out.print("The "); out.println(tree->name); out.println("is within a comfortable humidity range");
       break;
     case Ideal:
-      out.print("The "); out.print(tree->name); out.println("is within it's ideal humidity range");
+      out.print("The "); out.println(tree->name); out.println("is within it's ideal humidity range");
       break;
     case High:
-      out.print("it is too wet for the"); out.print(tree->name); out.println(" right now");
+      out.print("it is too wet for the"); out.println(tree->name); out.println(" right now");
       break;
     default:
       out.println(F("Whoops! Something went wrong"));
@@ -351,9 +351,7 @@ void printPlantLux(Print &out){
   if(illuminance >= 32000) {
     r = Direct;
   }
-  //adjust these magic numbers which correspond to sun down
-  if(current_h < 7 || current_h > 17) r = Night;
-  
+  out.print("time: "); out.print(current_h); out.print(":") out.println(current_m);
 
   
 
@@ -362,23 +360,21 @@ void printPlantLux(Print &out){
       out.print("You are in direct sunlight, which is ");
       if(level[2] == 1) out.print("ideal");
       else out.print("not ideal");
-      out.print("for the "); out.println(tree->name);
+      out.println("for the "); out.println(tree->name);
       break;
     case Partial:
       out.print("You are in partial sun or shade, which is ");
       if(level[1] == 1) out.print("ideal");
       else out.print("not ideal");
-      out.print("for the "); out.println(tree->name);
+      out.println("for the "); out.println(tree->name);
       break;
     case Indirect:
       out.print("You are in indirect sun, which is ");
       if(level[0] == 1) out.print("ideal");
       else out.print("not ideal");
-      out.print("for the "); out.println(tree->name);
+      out.println("for the "); out.println(tree->name);
       break;
-    case Night:
-     out.print("It's...night, the "); out.print(tree->name); out.println(" is sleeping");
-     break;
+=
     default:
       out.println(F("Whoops! Something went wrong"));
   }
@@ -474,11 +470,13 @@ void loop() {
     bool bPressed = !digitalRead(BUTTON_B);
     bool cPressed = !digitalRead(BUTTON_C);
 
-
-    if (aPressed && !lastA) whatShow = 0;
-    if (bPressed && !lastB) whatShow = 1;
-    if (cPressed && !lastC) whatShow = 2;
-
+    if (cPressed && lastC) {
+      //increment_plant();
+    }else{
+      if (aPressed && !lastA) whatShow = 0;
+      if (bPressed && !lastB) whatShow = 1;
+      if (cPressed && !lastC) whatShow = 2;
+    }
     if ((bPressed && !lastB) && (aPressed && !lastA)){ 
       SHOWPLANTS = !SHOWPLANTS;
     }
